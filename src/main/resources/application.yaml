@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: email-generator
+
+groq:
+  api:
+    key: ${GROQ_API_KEY}
+    url: ${GROQ_API_URL}
+  model: ${GROQ_MODEL}
